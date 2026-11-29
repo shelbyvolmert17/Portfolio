@@ -1,0 +1,268 @@
+
+/* Shelby Volmert - Professional Portfolio */
+/* CIS 300 Website Project */
+
+/* Website Color Palette */
+:root {
+    --text: #303650;
+    --background: #ffffff;
+    --primary: #d5eefa;
+    --secondary: #d6f2f5;
+    --accent: #e62457;
+}
+
+/* General Website Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 8%;
+    background-color: var(--background);
+}
+
+.logo {
+    border: 2px solid var(--text);
+    padding: 10px 15px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: var(--text);
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 25px;
+}
+
+nav a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 5%;
+}
+
+h1, h2, h3 {
+    color: var(--text);
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Welcome Section */
+.hero {
+    background-color: var(--primary);
+    text-align: center;
+    padding: 30px;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* Introduction and Quick Links */
+.home-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.about-preview {
+    padding: 25px;
+    border: 1px solid var(--primary);
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.headshot {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.quick-links {
+    background-color: var(--secondary);
+    padding: 25px;
+}
+
+.quick-links a {
+    color: var(--text);
+}
+
+/* Featured Projects */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    border: 1px solid var(--primary);
+    padding: 20px;
+    text-align: center;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--text);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid var(--text);
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--text);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: var(--primary);
+}
+
+/* Contact Form */
+form {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: var(--secondary);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 15px;
+    border: 1px solid var(--text);
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 150px;
+}
+
+/* Video */
+video {
+    width: 100%;
+    max-width: 700px;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: var(--text);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 768px) {
+    .home-content,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-layout {
+        flex-direction: column;
+    }
+
+    nav a {
+        padding: 8px 12px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
