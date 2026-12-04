@@ -269,3 +269,20 @@ footer p {
 
 nav a[aria-current="page"] { text-decoration: underline; font-weight: bold; }
 .button { background-color: #bd1745; }
+/* Prevent images from being cropped */
+.project-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
+
+.headshot {
+    object-fit: contain;
+}
