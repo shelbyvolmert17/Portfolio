@@ -266,3 +266,6 @@ footer p {
         padding: 20px;
     }
 }
+
+nav a[aria-current="page"] { text-decoration: underline; font-weight: bold; }
+.button { background-color: #bd1745; }
