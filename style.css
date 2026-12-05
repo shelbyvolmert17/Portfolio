@@ -286,3 +286,14 @@ nav a[aria-current="page"] { text-decoration: underline; font-weight: bold; }
 .headshot {
     object-fit: contain;
 }
+
+/* Featured Project Video */
+video {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+    object-fit: contain;
+}
